@@ -1,0 +1,28 @@
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.exe
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.deps.json
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.runtimeconfig.json
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.pdb
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.AssemblyInfoInputs.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.AssemblyInfo.cs
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.csproj.CoreCompileInputs.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\refint\IoTPlatform.Setup.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.pdb
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.genruntimeconfig.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.Setup\obj\Debug\net8.0\ref\IoTPlatform.Setup.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.exe
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.AssemblyInfoInputs.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.AssemblyInfo.cs
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.csproj.CoreCompileInputs.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\refint\IoTPlatform.Setup.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.pdb
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.deps.json
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.runtimeconfig.json
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\bin\Debug\net8.0\IoTPlatform.Setup.pdb
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\IoTPlatform.Setup.genruntimeconfig.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.Setup\obj\Debug\net8.0\ref\IoTPlatform.Setup.dll

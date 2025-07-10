@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "eTYseNZJFKeNS3sC1jq6zauJQYGvbsAyQ9gHjfG4mwY=",
+  "Source": "IoTPlatform.Api",
+  "BasePath": "_content/IoTPlatform.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

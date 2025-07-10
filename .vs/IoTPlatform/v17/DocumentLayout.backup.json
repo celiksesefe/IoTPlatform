@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.sensorsimulation\\iotplatform.sensorsimulation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|solutionrelative:iotplatform.sensorsimulation\\iotplatform.sensorsimulation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.sensorsimulation\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|solutionrelative:iotplatform.sensorsimulation\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.sensorsimulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|solutionrelative:iotplatform.sensorsimulation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.sensorsimulation\\models\\sensordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|solutionrelative:iotplatform.sensorsimulation\\models\\sensordata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.sensorsimulation\\options\\mqttoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A092ED12-36FC-4769-A178-0F0F52262709}|IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj|solutionrelative:iotplatform.sensorsimulation\\options\\mqttoptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F7FE413-AA11-4002-9BE1-E94CFF7B5EEF}|IoTPlatform.Setup\\IoTPlatform.Setup.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.setup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F7FE413-AA11-4002-9BE1-E94CFF7B5EEF}|IoTPlatform.Setup\\IoTPlatform.Setup.csproj|solutionrelative:iotplatform.setup\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB3BDB1C-4A58-4760-BFB1-C723AE5B2518}|IoTPlatform.WorkerService\\IoTPlatform.WorkerService.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.workerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DB3BDB1C-4A58-4760-BFB1-C723AE5B2518}|IoTPlatform.WorkerService\\IoTPlatform.WorkerService.csproj|solutionrelative:iotplatform.workerservice\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A15F59B2-6E61-4160-BF8D-7D08AB624BFA}|IoTPlatform.Api\\IoTPlatform.Api.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A15F59B2-6E61-4160-BF8D-7D08AB624BFA}|IoTPlatform.Api\\IoTPlatform.Api.csproj|solutionrelative:iotplatform.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A15F59B2-6E61-4160-BF8D-7D08AB624BFA}|IoTPlatform.Api\\IoTPlatform.Api.csproj|c:\\users\\hesap\\downloads\\iotplatform-master (1)\\iotplatform-master\\iotplatform.api\\services\\influxdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A15F59B2-6E61-4160-BF8D-7D08AB624BFA}|IoTPlatform.Api\\IoTPlatform.Api.csproj|solutionrelative:iotplatform.api\\services\\influxdbservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SensorData.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Models\\SensorData.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.SensorSimulation\\Models\\SensorData.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Models\\SensorData.cs",
+              "RelativeToolTip": "IoTPlatform.SensorSimulation\\Models\\SensorData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T11:17:41.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MqttOptions.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Options\\MqttOptions.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.SensorSimulation\\Options\\MqttOptions.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Options\\MqttOptions.cs",
+              "RelativeToolTip": "IoTPlatform.SensorSimulation\\Options\\MqttOptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T11:17:38.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Worker.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.SensorSimulation\\Worker.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Worker.cs",
+              "RelativeToolTip": "IoTPlatform.SensorSimulation\\Worker.cs",
+              "ViewState": "AgIAAM0AAAAAAAAAAAAgwOwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T11:17:31.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Program.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.SensorSimulation\\Program.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\Program.cs",
+              "RelativeToolTip": "IoTPlatform.SensorSimulation\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T11:17:29.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.Setup\\Program.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.Setup\\Program.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.Setup\\Program.cs",
+              "RelativeToolTip": "IoTPlatform.Setup\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T10:48:25.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IoTPlatform.SensorSimulation.csproj",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj",
+              "RelativeDocumentMoniker": "IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj",
+              "RelativeToolTip": "IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-10T10:32:43.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAANwUAAAAAAAAAAAWwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-07-10T11:07:46.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.WorkerService\\appsettings.json",
+              "RelativeDocumentMoniker": "IoTPlatform.WorkerService\\appsettings.json",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.WorkerService\\appsettings.json",
+              "RelativeToolTip": "IoTPlatform.WorkerService\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-18T08:32:29.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "IoTPlatform.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T10:54:12.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InfluxDbService.cs",
+              "DocumentMoniker": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.Api\\Services\\InfluxDbService.cs",
+              "RelativeDocumentMoniker": "IoTPlatform.Api\\Services\\InfluxDbService.cs",
+              "ToolTip": "C:\\Users\\Hesap\\Downloads\\IoTPlatform-master (1)\\IoTPlatform-master\\IoTPlatform.Api\\Services\\InfluxDbService.cs",
+              "RelativeToolTip": "IoTPlatform.Api\\Services\\InfluxDbService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACEAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T08:24:31.579Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.exe
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\appsettings.json
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.deps.json
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.runtimeconfig.json
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.pdb
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Hosting.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\MQTTnet.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.csproj.AssemblyReference.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.AssemblyInfoInputs.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.AssemblyInfo.cs
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatf.A29116BA.Up2Date
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\refint\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.pdb
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.genruntimeconfig.cache
+C:\Users\Efe\source\repos\IoTPlatform.WorkerService\IoTPlatform.SensorSimulation\obj\Debug\net6.0\ref\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.exe
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\appsettings.json
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.deps.json
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.runtimeconfig.json
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.pdb
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Hosting.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\MQTTnet.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.csproj.AssemblyReference.cache
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.AssemblyInfoInputs.cache
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.AssemblyInfo.cs
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatf.A29116BA.Up2Date
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\refint\IoTPlatform.SensorSimulation.dll
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.pdb
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.genruntimeconfig.cache
+C:\Users\Efe\source\repos\IoTPlatform\IoTPlatform.SensorSimulation\obj\Debug\net6.0\ref\IoTPlatform.SensorSimulation.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.exe
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\appsettings.json
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.deps.json
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.runtimeconfig.json
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\IoTPlatform.SensorSimulation.pdb
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Binder.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.CommandLine.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.EnvironmentVariables.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Configuration.UserSecrets.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Hosting.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Hosting.Abstractions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Configuration.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Console.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.Debug.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.EventLog.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Logging.EventSource.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Options.ConfigurationExtensions.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\MQTTnet.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.Messages.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.EventLog.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.csproj.AssemblyReference.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.AssemblyInfoInputs.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.AssemblyInfo.cs
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.csproj.CoreCompileInputs.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatf.A29116BA.Up2Date
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\refint\IoTPlatform.SensorSimulation.dll
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.pdb
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\IoTPlatform.SensorSimulation.genruntimeconfig.cache
+C:\Users\Hesap\Downloads\IoTPlatform-master (1)\IoTPlatform-master\IoTPlatform.SensorSimulation\obj\Debug\net6.0\ref\IoTPlatform.SensorSimulation.dll

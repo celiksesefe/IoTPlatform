@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "IoTPlatform.WorkerService\\IoTPlatform.WorkerService.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "IoTPlatform.Api\\IoTPlatform.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "IoTPlatform.SensorSimulation\\IoTPlatform.SensorSimulation.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

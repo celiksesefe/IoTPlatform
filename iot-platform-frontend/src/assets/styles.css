@@ -1,0 +1,390 @@
+/* Base styles */
+:root {
+  --primary-color: #3B82F6;
+  --primary-color-dark: #2563EB;
+  --surface-ground: #f8f9fa;
+  --surface-card: #ffffff;
+  --surface-border: #dee2e6;
+  --text-color: #495057;
+  --text-color-secondary: #6c757d;
+  --border-radius: 6px;
+  --transition-duration: 0.2s;
+  
+  /* Sensor colors */
+  --temperature-color: #FF6384;
+  --humidity-color: #36A2EB;
+  --co2-color: #4BC0C0;
+  --battery-color: #9966FF;
+  
+  /* Status colors */
+  --success-color: #4CAF50;
+  --warning-color: #FFC107;
+  --danger-color: #F44336;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text-color);
+  background-color: var(--surface-ground);
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4 {
+  color: #2c3e50;
+  margin-top: 0;
+}
+
+/* PrimeVue Icons */
+.pi {
+  font-family: 'PrimeIcons';
+
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  display: inline-block;
+}
+
+.pi-thermometer:before {
+  content: "\e9fa";
+}
+
+.pi-filter:before {
+  content: "\e94b";
+}
+
+.pi-device:before {
+  content: "\e957";
+}
+
+.pi-info-circle:before {
+  content: "\e98e";
+}
+
+.pi-cloud:before {
+  content: "\e974";
+}
+
+.pi-battery:before {
+  content: "\e937";
+}
+
+/* PrimeVue-like Button Styles */
+.p-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  background: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border-radius: var(--border-radius);
+  transition: background-color var(--transition-duration), border-color var(--transition-duration);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.p-button:hover {
+  background: var(--primary-color-dark);
+  border-color: var(--primary-color-dark);
+}
+
+/* PrimeVue-like Card Styles */
+.p-card {
+  background: var(--surface-card);
+  border-radius: var(--border-radius);
+  box-shadow: 0 2px 1px -1px rgba(0,0,0,0.2), 
+              0 1px 1px 0 rgba(0,0,0,0.14), 
+              0 1px 3px 0 rgba(0,0,0,0.12);
+  margin-bottom: 1rem;
+  overflow: hidden;
+}
+
+.p-card-title {
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin: 0;
+  padding: 1.25rem 1.25rem 0.5rem 1.25rem;
+}
+
+.p-card-subtitle {
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--text-color-secondary);
+  margin: 0;
+  padding: 0 1.25rem 1.25rem 1.25rem;
+}
+
+.p-card-content {
+  padding: 1.25rem;
+}
+
+/* PrimeVue-like Table Styles */
+.p-datatable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.p-datatable th {
+  text-align: left;
+  padding: 1rem;
+  border-bottom: 1px solid var(--surface-border);
+  font-weight: 600;
+}
+
+.p-datatable td {
+  text-align: left;
+  padding: 1rem;
+  border-bottom: 1px solid var(--surface-border);
+}
+
+/* PrimeVue-like TabView Styles */
+.p-tabview {
+  display: flex;
+  flex-direction: column;
+}
+
+.p-tabview-nav {
+  display: flex;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  border-bottom: 1px solid var(--surface-border);
+}
+
+.p-tabview-nav-link {
+  padding: 1rem;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  font-weight: 600;
+  transition: border-color var(--transition-duration);
+}
+
+.p-tabview-nav-link.p-tabview-selected {
+  border-bottom-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+/* PrimeVue-like Form Controls */
+.p-calendar, .p-dropdown, .p-inputtext {
+  padding: 0.5rem;
+  border: 1px solid var(--surface-border);
+  border-radius: var(--border-radius);
+  width: 100%;
+  transition: border-color var(--transition-duration), box-shadow var(--transition-duration);
+}
+
+.p-calendar:focus, .p-dropdown:focus, .p-inputtext:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 1px var(--primary-color);
+}
+
+/* PrimeVue-like Spinner */
+.p-progress-spinner {
+  width: 50px;
+  height: 50px;
+  display: inline-block;
+  border: 4px solid rgba(59, 130, 246, 0.25);
+  border-radius: 50%;
+  border-top-color: var(--primary-color);
+  animation: p-progress-spinner-animation 1s infinite linear;
+}
+
+@keyframes p-progress-spinner-animation {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Sensor-specific Styles */
+.sensor-dashboard {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 2rem;
+}
+
+.sensor-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.sensor-card {
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  background: var(--surface-card);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform var(--transition-duration);
+  cursor: pointer;
+}
+
+.sensor-card:hover {
+  transform: translateY(-2px);
+}
+
+.sensor-card.active {
+  border-left: 4px solid var(--primary-color);
+}
+
+.sensor-reading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 1.5rem;
+  border-radius: var(--border-radius);
+  background: var(--surface-ground);
+}
+
+.sensor-value {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.sensor-label {
+  font-size: 1rem;
+  color: var(--text-color-secondary);
+}
+
+.temperature-card {
+  border-top: 3px solid var(--temperature-color);
+}
+
+.humidity-card {
+  border-top: 3px solid var(--humidity-color);
+}
+
+.co2-card {
+  border-top: 3px solid var(--co2-color);
+}
+
+.battery-card {
+  border-top: 3px solid var(--battery-color);
+}
+
+/* Battery indicator */
+.battery-indicator {
+  width: 100%;
+  height: 12px;
+  background-color: #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.battery-level {
+  height: 100%;
+  transition: width 0.5s ease;
+}
+
+.battery-level.high {
+  background-color: var(--success-color);
+}
+
+.battery-level.medium {
+  background-color: var(--warning-color);
+}
+
+.battery-level.low {
+  background-color: var(--danger-color);
+}
+
+/* Chart container styling */
+.chart-container {
+  height: 250px;
+  margin-top: 1rem;
+}
+
+/* Responsive layout adjustments */
+@media (max-width: 768px) {
+  .sensor-dashboard {
+    grid-template-columns: 1fr;
+  }
+  
+  .sensor-readings {
+    grid-template-columns: 1fr;
+  }
+  
+  .sensor-value {
+    font-size: 2rem;
+  }
+}
+
+/* Animation for data updates */
+@keyframes highlight {
+  0% {
+    background-color: rgba(59, 130, 246, 0.1);
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+.highlight-update {
+  animation: highlight 2s ease-out;
+}
+
+/* Application layout */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo h1 {
+  margin: 0;
+  color: white;
+  font-size: 1.5rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 0.5rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+nav a:hover,
+nav a.router-link-active {
+  border-color: white;
+}
+
+main {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+}
